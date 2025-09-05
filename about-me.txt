@@ -1,0 +1,6 @@
+About Me
+I’m Sanu, a tech enthusiast exploring the world of AI and automation. Recently, I learned about APIs (Application Programming Interfaces) — they act like messengers that let two different applications talk to each other.
+
+Real-world example: I integrated a payment gateway API for an e-commerce project. Instead of building the whole payment system from scratch, I just connected the gateway API, and it handled secure transactions, refunds, and order confirmations automatically.
+
+This not only saved time but also made the project scalable and professional.
